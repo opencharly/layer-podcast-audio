@@ -11,7 +11,7 @@ Canonical files:
   `check-podcast-audio-pod:` bed, and the `podcast-audio-skill:` skill entity.
 - `scripts/podcast-render` — the renderer itself (a POSIX shell script; a candy's build
   context is the directory holding its `charly.yml`, so it sits beside it under `scripts/`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
 ## Load these skills first (R0)
@@ -53,6 +53,5 @@ Canonical files:
 
 ## Landing
 
-- PR-only. No CHANGELOG file is staged in a PR: the PR body IS the changelog, and
-  `tag-on-merge` writes `CHANGELOG/<merge-time CalVer>.md` from it at merge time. The
+- PR-only. The PR body becomes the squash commit, and `tag-on-merge` tags it at merge time. The
   authoritative rulebook is the umbrella `AGENTS.md` in `opencharly/opencharly`.
